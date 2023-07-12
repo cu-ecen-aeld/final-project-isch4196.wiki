@@ -1,12 +1,12 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project is a self-balancing robot with a camera stream to a host. The motivation behind this project stems from wanting to create something that involved physical moving parts, as all of my previous projects been static, with the most being able to interact with some sort of screen. Looking over projects that have been created on the raspberry pi, I thought that this would be something approachable, since it is something that already has been done. Besides this, I also wanted to learn and implement control theory, and most important of all how to integrate things such as GPIO and sensors from a driver and application standpoint. 
 
+This project will utilize a raspberry pi as the embedded linux system to implement the algorithms to control the self-balancing robot. There will be a user application in which the user can look at the camera stream, and also control the robot with the arrow keys. 
+
+TBD: Include block diagram showing hardware components and interactions.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system for this project will be Yocto. From my limited knowledge, Yocto seems to be used more in the workplace, and personally is easier to use.
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
