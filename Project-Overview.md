@@ -9,9 +9,7 @@ TBD: Include block diagram showing hardware components and interactions.
 The target build system for this project will be Yocto. From my limited knowledge, Yocto seems to be used more in the workplace, and personally is easier to use.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The hardware platform that will be used for this project is a single raspberry pi 3b. The hardware has been sourced by myself and support for the build platform is provided by the [course wiki](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki).
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
