@@ -12,7 +12,10 @@ The target build system for this project will be Yocto. From my limited knowledg
 The hardware platform that will be used for this project is a single raspberry pi 3b. The hardware has been sourced by myself and support for the build platform is provided by the [course wiki](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki).
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+Here are a list of open source projects that will be used:
+[meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi)
+[pigpio](https://github.com/joan2937/pigpio)
+[libcamera](https://github.com/raspberrypi/libcamera)
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
