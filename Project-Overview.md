@@ -18,10 +18,21 @@ Here are a list of open source projects that will be used:
 [libcamera](https://github.com/raspberrypi/libcamera)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Previous course content that will be used in the project will primarily be socket programming. This will be used to control the balance bot over wifi, doing this such as moving the bot forward, backward, left, right, etc., for enabling/disabling the camera stream, and adjusting the PID values to make sure the bot actually balances.
+
+Additionally, some previous content that will be used in the project include:
+* Signals
+* Timers
+* Daemons
+* Writing yocto recipes
+* Device trees
 
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+New content that may or may not have been discussed extensively in class include:
+* Manipulation of GPIO in Linux (in my case I use the pigpio library)
+* Integration of a testing framework (ceedling)
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
@@ -29,18 +40,12 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at [[link](https://github.com/cu-ecen-aeld/final-project-isch4196)]
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+Application code will be hosted in in a repository at [link](https://github.com/isch4196/balbot)
 
 ## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+isch: Mechanical, electrical, firmware
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[link](https://github.com/users/isch4196/projects/1/views/1)
