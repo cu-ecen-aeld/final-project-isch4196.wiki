@@ -3,7 +3,7 @@ This project is a self-balancing robot with a camera stream to a host. The motiv
 
 This project will utilize a raspberry pi as the embedded linux system to implement the algorithms to control the self-balancing robot. There will be a user application in which the user can look at the camera stream, and also control the robot with the arrow keys. 
 
-TBD: Include block diagram showing hardware components and interactions.
+
 
 # Target Build System
 The target build system for this project will be Yocto. From my limited knowledge, Yocto seems to be used more in the workplace, and personally is easier to use.
