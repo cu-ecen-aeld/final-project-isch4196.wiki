@@ -28,8 +28,6 @@ Additionally, some previous content that will be used in the project include:
 * Device trees
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-
 New content that may or may not have been discussed extensively in class include:
 * Manipulation of GPIO in Linux (in my case I use the pigpio library)
 * Integration of a testing framework (ceedling)
