@@ -13,9 +13,9 @@ The hardware platform that will be used for this project is a single raspberry p
 
 # Open Source Projects Used
 Here are a list of open source projects that will be used:
-[meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi)
-[pigpio](https://github.com/joan2937/pigpio)
-[libcamera](https://github.com/raspberrypi/libcamera)
+* [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi)
+* [pigpio](https://github.com/joan2937/pigpio)
+* [libcamera](https://github.com/raspberrypi/libcamera)
 
 # Previously Discussed Content
 Previous course content that will be used in the project will primarily be socket programming. This will be used to control the balance bot over wifi, doing this such as moving the bot forward, backward, left, right, etc., for enabling/disabling the camera stream, and adjusting the PID values to make sure the bot actually balances.
