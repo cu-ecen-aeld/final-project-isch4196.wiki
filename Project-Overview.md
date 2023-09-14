@@ -43,7 +43,7 @@ Yocto Repository will be hosted at [link](https://github.com/cu-ecen-aeld/final-
 Application code will be hosted in in a repository at [link](https://github.com/isch4196/balbot)
 
 ## Team project members:
-isch: Mechanical, electrical, firmware
+isch: mechanical, electrical, firmware
 
 # Schedule Page
 [link](https://github.com/users/isch4196/projects/1/views/1)
