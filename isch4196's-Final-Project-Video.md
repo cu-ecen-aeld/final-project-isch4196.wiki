@@ -2,7 +2,8 @@
 This page provide's an overview of isch4196's contribution to the AESD Final Project 
 
 # Video Outline
-Video Link: <TODO>
+Video Link: TODO
+
 The video demonstrates:
 * Setup of balbot
 * The robot balancing
