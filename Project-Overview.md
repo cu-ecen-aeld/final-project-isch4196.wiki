@@ -34,7 +34,7 @@ New content that may or may not have been discussed extensively in class include
 * Integration of a testing framework (ceedling)
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+* NA
 
 # Source Code Organization
 Yocto Repository will be hosted at [link](https://github.com/cu-ecen-aeld/final-project-isch4196)
