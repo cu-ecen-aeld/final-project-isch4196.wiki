@@ -26,6 +26,7 @@ Additionally, some previous content that will be used in the project include:
 * Daemons
 * Writing yocto recipes
 * Device trees
+* Forking and excl
 
 # New Content
 New content that may or may not have been discussed extensively in class include:
