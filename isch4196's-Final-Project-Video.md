@@ -4,11 +4,14 @@ This page provide's an overview of isch4196's contribution to the AESD Final Pro
 # Video Outline
 Video Link: TODO
 
-The video demonstrates:
-* Setup of balbot
-* The robot balancing
-* Being able to control the robot from a tcp connection
-* Being able to see a udp video stream from a host computer
+The video:
+* Explains the project goals
+* Discusses the challenges
+* Demonstrates setup of balbot
+* Demonstrates the robot balancing
+* Demonstrates controlling robot from a tcp connection
+* Demonstrates viewing udp video stream on a host computer
+* Discusses future considerations
 
 # Challenges
 * Implementing a real project in Yocto
