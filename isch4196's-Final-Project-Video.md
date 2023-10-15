@@ -2,7 +2,7 @@
 This page provide's an overview of isch4196's contribution to the AESD Final Project 
 
 # Video Outline
-Video Link: TODO
+Video Link: https://drive.google.com/file/d/1oYYqF0V4EGQxiAoT9bWJxnTSIB3yDjXn/view?usp=sharing
 
 The video:
 * Explains the project goals
